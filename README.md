@@ -10,7 +10,7 @@ CS student at the University of Groningen, 3rd year.
 
 At [Cover](https://www.svcover.nl/), the CS study association at RUG:
 - Secretary, Fully Connected Graph Committee *(Sep 2024 – Present)*
-- Member, Circuitree Committee *(Jun 2024 – Present)*
+- Secretary, Circuitree Committee *(Jun 2024 – Present)*
 
 
 ## 🌐 Socials:
