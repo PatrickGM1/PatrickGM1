@@ -31,10 +31,8 @@ At [Cover](https://www.svcover.nl/), the CS study association at RUG:
 ## ~/pinned
 
 **[Musical-Journey-Dashboard](https://github.com/PatrickGM1/Musical-Journey-Dashboard)** &middot; personal dashboard to track piano and guitar practice, sheet music, tabs, and songs I'm learning.
-`React` `TypeScript` `Java` `CSS` `Docker`
 
 **[flashmd](https://github.com/PatrickGM1/flashmd)** &middot; flash cards from a `.md` file, with spaced repetition (Leitner boxes) and Anki-style grading.
-`React` `Vite` `TypeScript` `MUI` `Vitest` `Java 21` `Spring Boot` `Maven` `JUnit` `nginx` `Docker` `GitHub Actions`
 
 ## ~/stack
 
