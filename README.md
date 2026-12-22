@@ -1,41 +1,37 @@
-<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Patrick Gheba. Still figuring things out, servers are up and running though :)">
 
-# Hi, I'm Patrick
+I study Computing Science at the University of Groningen and work as a data centre technician.
 
-CS student and hardware technician, based in Groningen, Netherlands.
+[Website](https://guba.dev) · [LinkedIn](https://www.linkedin.com/in/patrick-gheba/) · [Blog](https://guba.dev/blog/)
 
-[![Website](https://img.shields.io/badge/guba.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://guba.dev)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrickgheba@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patrick-gheba)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/patrickgm)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/patrickgheba)
+## Experience
 
-</div>
+- **Data centre technician**, Young Orange, contracted for NTT (Mar 2026 – present). Server hardware, copper and fibre cabling, and incidents in a live data centre.
+- **Software engineer intern**, ASML (Feb – Jul 2025). Automated the updating and analysis of quality KPIs with CI/CD pipelines.
+- **Teaching assistant, Computer Networks**, University of Groningen (Apr – Jul 2025). Ran labs with students and helped with grading.
+- **Database developer intern**, GSP Training (Jan – Mar 2022). Designed a relational database and built a C# application on top of it.
 
-## ~/whoami
+## Projects
 
-```txt
-name      Patrick Gheba
-study     BSc Computer Science, University of Groningen (3rd year)
-work      Hardware technician at NTT, Google data centres, Groningen region, NL
-location  Groningen, Netherlands
-site      guba.dev
-```
+| Project | What it is | Built with |
+|---|---|---|
+| **[Infra](https://gitlab.com/PatrickGM1/infra)** | Self-hosted Kubernetes cluster that runs my own apps, with GitOps, monitoring and managed DNS | RKE2, Argo CD, Terraform, Prometheus, Grafana |
+| **[FlashMD](https://github.com/PatrickGM1/flashmd)** ([live](https://flashmd.guba.dev)) | Flashcards from a markdown file, with spaced repetition and user accounts | React, TypeScript, Spring Boot |
+| **[MusicDash](https://github.com/PatrickGM1/Musical-Journey-Dashboard)** ([live](https://musicdash.guba.dev)) | Dashboard for piano and guitar practice logs, sheet music and tabs | React, TypeScript, Java |
 
-## ~/extracurriculars
+**University group projects:** [fake news detection](https://github.com/PatrickGM1/Applied-ML-Project) (TF-IDF and BERT), [emotion classification](https://github.com/PatrickGM1/LLM-2026-Group6) in English and Romanian (prompting and LoRA), [recipe recommender](https://github.com/PatrickGM1/Knowledge-Technology-Practical-team-10) (rule-based inference), [zombie outbreak simulation](https://github.com/PatrickGM1/ATPFinalProject) (NetLogo).
 
-At [Cover](https://www.svcover.nl/), the CS study association at RUG:
-- Secretary, Fully Connected Graph Committee *(Sep 2024 - Present)*
-- Secretary, Circuitree Committee *(Jun 2024 - Present)*
+## Skills
 
-## ~/pinned
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Python, Java, TypeScript, C, C++, React, Spring Boot, FastAPI, Linux, Docker, Kubernetes, Terraform, Prometheus, Grafana">
+</picture>
 
-**[Musical-Journey-Dashboard](https://github.com/PatrickGM1/Musical-Journey-Dashboard)** &middot; personal dashboard to track piano and guitar practice, sheet music, tabs, and songs I'm learning.
+Also SQL, Argo CD, CI/CD, TCP/IP and DNS. On the hardware side: server installation, copper and fibre cabling, optical link checks.
 
-**[flashmd](https://github.com/PatrickGM1/flashmd)** &middot; flash cards from a `.md` file, with spaced repetition (Leitner boxes) and Anki-style grading.
+## Outside of work
 
-## ~/stack
+Vice chair of the Fully Connected Graph programming committee at [Cover](https://www.svcover.nl/), the study association for Computing Science. Helped organise the Benelux Algorithm Programming Contest 2024 and work on the [contest website](https://github.com/Fully-Connected-Graph/GAPC-Website).
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge)
+I play piano and guitar, and I put the recipes I cook most in a [recipe book](https://github.com/PatrickGM1/recipe-book).
