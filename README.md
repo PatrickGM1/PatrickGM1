@@ -18,7 +18,6 @@ Computing Science student at the University of Groningen and data centre technic
 | **[Infra](https://gitlab.com/PatrickGM1/infra)** | Self-hosted Kubernetes cluster that runs my own apps, with GitOps, monitoring and managed DNS | RKE2, Argo CD, Terraform, Prometheus, Grafana |
 | **[FlashMD](https://github.com/PatrickGM1/flashmd)** ([live](https://flashmd.guba.dev)) | Flashcards from a markdown file, with spaced repetition and user accounts | React, TypeScript, Spring Boot |
 | **[MusicDash](https://github.com/PatrickGM1/Musical-Journey-Dashboard)** ([live](https://musicdash.guba.dev)) | Dashboard for piano and guitar practice logs, sheet music and tabs | React, TypeScript, Java |
-| **[Ethernet cable tester](https://github.com/PatrickGM1/DIY-Ethernet-Cable-Tester)** | Handheld tester for freshly crimped RJ45 cables. In progress | RP2040, Python, soldering |
 
 **University group projects:** [fake news detection](https://github.com/PatrickGM1/Applied-ML-Project) (TF-IDF and BERT), [emotion classification](https://github.com/PatrickGM1/LLM-2026-Group6) in English and Romanian (prompting and LoRA), [recipe recommender](https://github.com/PatrickGM1/Knowledge-Technology-Practical-team-10) (rule-based inference), [zombie outbreak simulation](https://github.com/PatrickGM1/ATPFinalProject) (NetLogo).
 
