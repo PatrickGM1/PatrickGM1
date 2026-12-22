@@ -6,7 +6,7 @@ Computing Science student at the University of Groningen and data centre technic
 
 ## Experience
 
-- **Data centre technician**, Young Orange, contracted for NTT (Mar 2026 – present). Server hardware, copper and fibre cabling, and incidents in a live data centre. Weekend shift leader for a team of 8 to 15.
+- **Data centre technician**, Young Orange, contracted for NTT (Mar 2026 – present). Server hardware, copper and fibre cabling, and incidents in a live data centre.
 - **Software engineer intern**, ASML (Feb – Jul 2025). Automated the updating and analysis of quality KPIs with CI/CD pipelines.
 - **Teaching assistant, Computer Networks**, University of Groningen (Apr – Jul 2025). Ran labs with students and helped with grading.
 - **Database developer intern**, GSP Training (Jan – Mar 2022). Designed a relational database and built a C# application on top of it.
